@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  React Native lead engineer, <a href="https://kesha-antonov.com/react-native-developer">available for hire</a>.<br/>
+  Apps, case studies and library docs: <a href="https://kesha-antonov.com">kesha-antonov.com</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/sponsors/kesha-antonov">
     <img src="https://img.shields.io/badge/💛_Sponsor_my_work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor kesha-antonov" />
   </a>
